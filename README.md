@@ -1,91 +1,95 @@
-# Credit Scoring Model – CodeAlpha Internship Task 1
 
-## Project Overview
-This project predicts an individual's credit risk using machine learning classification algorithms. It classifies applicants as **Good Risk** or **Bad Risk** based on financial information from the German Credit Risk Dataset.
+# 💳 Credit Scoring Model – CodeAlpha Internship Task 1
 
-## Objective
-To develop a credit scoring model using historical financial data and evaluate its performance using classification metrics.
+## 📌 Project Overview
 
-## Dataset
-- **Name:** German Credit Risk Dataset
-- **Source:** UCI Machine Learning Repository
-- **Records:** 1,000
-- **Input features:** 20
-- **Target:** Good Risk / Bad Risk
+This project predicts an individual's creditworthiness using Machine Learning classification algorithms.
 
-## Technologies Used
+The model classifies loan applicants into:
+
+- Good Credit Risk
+- Bad Credit Risk
+
+The project uses the German Credit Risk Dataset from the UCI Machine Learning Repository.
+
+## 🎯 Objective
+
+To develop a Credit Scoring Model using historical financial data and evaluate its performance using classification metrics.
+
+## 📊 Dataset
+
+- Dataset: German Credit Risk Dataset
+- Source: UCI Machine Learning Repository
+- Total Records: 1,000
+- Original Input Features: 20
+- Target Variable: Credit Risk Class
+
+## 🛠️ Technologies Used
+
 - Python
-- Pandas and NumPy
-- Matplotlib and Seaborn
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 - Scikit-learn
 - Joblib
-- UCI Machine Learning Repository
+- Streamlit
+- UCI ML Repository
 
-## Machine Learning Algorithms
+## 🤖 Machine Learning Algorithms
+
+Three classification algorithms are implemented:
+
 1. Logistic Regression
-2. Decision Tree
-3. Random Forest
+2. Decision Tree Classifier
+3. Random Forest Classifier
 
-## Project Workflow
+## ⚙️ Project Workflow
+
 1. Dataset loading and exploration
 2. Data cleaning and preprocessing
 3. Feature engineering
-4. Encoding categorical features and scaling numerical features
-5. Training three classification models
-6. Model evaluation and comparison
-7. Credit risk prediction for a new applicant
+4. Handling missing values
+5. Categorical feature encoding
+6. Numerical feature scaling
+7. Model training
+8. Model evaluation and comparison
+9. New applicant credit risk prediction
+10. Interactive web application using Streamlit
 
-## Feature Engineering
-Two additional features were created:
-- Credit duration in years
-- Credit amount per month
+## 🧮 Feature Engineering
 
-## Model Evaluation
+Two additional features are created:
 
-The following results were obtained during model training:
+- Credit Duration in Years
+- Credit Amount Per Month
 
-| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
-|---|---:|---:|---:|---:|---:|
-| Logistic Regression | 75.50% | 56.32% | 81.67% | 66.67% | 0.8071 |
-| Decision Tree | 67.50% | 45.90% | 46.67% | 46.28% | 0.6155 |
-| Random Forest | 78.50% | 64.41% | 63.33% | 63.87% | 0.8011 |
+## 📈 Model Evaluation
 
-Random Forest achieved the highest accuracy in this evaluation. Logistic Regression achieved the highest recall and ROC-AUC.
+The models are evaluated using:
 
-## Prediction Example
-The prediction script was tested successfully.
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC
+- Confusion Matrix
+- ROC Curve
 
-- **Predicted Credit Risk:** Good Risk
-- **Estimated Bad Risk Probability:** 4.50%
+### Reported Model Results
 
-## How to Run the Project
+| Algorithm | Accuracy | ROC-AUC |
+|---|---:|---:|
+| Logistic Regression | 75.50% | 0.8071 |
+| Decision Tree | 67.50% | 0.6155 |
+| Random Forest | 78.50% | 0.8011 |
 
-### 1. Install dependencies
-```bash
-pip install -r requirements.txt
-```
+Random Forest achieved the highest reported accuracy.
 
-### 2. Load and explore the dataset
-```bash
-python credit_scoring.py
-```
+These results are from the previous model evaluation and should be updated if the models are retrained.
 
-### 3. Preprocess the dataset
-```bash
-python preprocessing.py
-```
+## 📂 Project Structure
 
-### 4. Train and evaluate the models
-```bash
-python model_training.py
-```
-
-### 5. Predict credit risk
-```bash
-python predict_credit.py
-```
-
-## Project Structure
 ```text
 CodeAlpha_CreditScoringModel/
 │
@@ -106,15 +110,84 @@ CodeAlpha_CreditScoringModel/
 ├── preprocessing.py
 ├── model_training.py
 ├── predict_credit.py
+├── app.py
 ├── new_applicant.csv
 ├── requirements.txt
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
-## Disclaimer
-This project is developed for educational purposes as part of the CodeAlpha Machine Learning Internship. Its predictions are based on a sample dataset and should not be used as the sole basis for real-world lending decisions.
+## 🚀 Installation and Execution
 
-## Author
-Saka Sahithi
+### Step 1: Clone the Repository
 
-**Internship:** CodeAlpha – Machine Learning
+```bash
+git clone https://github.com/sahithisaka12-cloud/CodeAlpha_CreditScoringModel.git
+```
+
+### Step 2: Open Project Directory
+
+```bash
+cd CodeAlpha_CreditScoringModel
+```
+
+### Step 3: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Load the Dataset
+
+```bash
+python credit_scoring.py
+```
+
+### Step 5: Perform Data Preprocessing
+
+```bash
+python preprocessing.py
+```
+
+### Step 6: Train and Evaluate Models
+
+```bash
+python model_training.py
+```
+
+### Step 7: Predict New Applicant Credit Risk
+
+```bash
+python predict_credit.py
+```
+
+### Step 8: Launch the Web Application
+
+```bash
+streamlit run app.py
+```
+
+## 🌐 Web Application Features
+
+The Streamlit application provides:
+
+- Applicant CSV upload
+- Applicant information review and editing
+- Credit risk prediction
+- Good Risk and Bad Risk classification
+- Bad Risk probability
+- Downloadable prediction results
+
+## ⚠️ Disclaimer
+
+This project is developed for educational purposes as part of the CodeAlpha Machine Learning Internship.
+
+The model uses a sample dataset and should not be used as the sole basis for real-world financial or lending decisions.
+
+## 👩‍💻 Author
+
+**Saka Sahithi**
+
+CodeAlpha – Machine Learning Internship
+
+**Project:** Credit Scoring Model – Task 1
